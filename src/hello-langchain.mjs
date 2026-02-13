@@ -11,5 +11,5 @@ const model = new ChatOpenAI({ 
     },
 });
 
-const response = await model.invoke("我叫欧慧婵");
+const response = await model.invoke("hello");
 console.log(response.content);
